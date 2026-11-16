@@ -1,13 +1,13 @@
 {
   "name": "develop21",
   "owner": { "name": "Develop21", "url": "https://develop21.ai" },
-  "description": "Job search and job tracker for Claude. One search across Indeed, LinkedIn and company careers pages, a shortlist of what's new, honest fit reviews, and resumes and cover letters in your own words.",
+  "description": "Job search & job tracker. Search Indeed, LinkedIn & company job sites. Your resume, questionnaires & career chat build your profile for honest fit reviews, resumes & cover letters in your own words.",
   "plugins": [
     {
       "name": "develop21",
       "source": "./",
-      "description": "Job search and job tracker for Claude. One search across Indeed, LinkedIn and company careers pages, a shortlist of what's new, honest fit reviews, and resumes and cover letters in your own words.",
-      "version": "0.16.0",
+      "description": "Job search & job tracker. Search Indeed, LinkedIn & company job sites. Your resume, questionnaires & career chat build your profile for honest fit reviews, resumes & cover letters in your own words.",
+      "version": "0.18.0",
       "author": { "name": "Develop21", "url": "https://develop21.ai" },
       "homepage": "https://develop21.ai",
       "license": "LicenseRef-Develop21-Proprietary",

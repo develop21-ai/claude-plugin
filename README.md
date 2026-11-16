@@ -1,18 +1,18 @@
 # Job Search by Develop21 — Claude Plugin
 
-Job Search by Develop21 is a job search planner and job application tracker for Claude. With it, Claude searches for jobs across Indeed, LinkedIn, company careers pages and more, gathers new ones into one shortlist, and tracks each job you pursue through applications, interviews and offers.
+Job Search by Develop21 is a job search planner and application tracker for Claude. With it, Claude searches for jobs across Indeed, LinkedIn, company careers pages and more, gathers new ones into one shortlist, and tracks each job you pursue through applications, interviews and offers.
 
-It starts with your Career Profile. Claude turns your resume or CV and your conversation into a 20-dimension profile: experience highlights, strengths, skills, target roles, career goals, location, remote preferences and more. It loads whenever you use Develop21, so you never start over.
+It starts with your Career Profile. Claude builds it from your resume or CV and your conversation: experience, strengths, skills, target roles, career goals and more. It loads every time, so you never start over.
 
-From that profile, Develop21 builds precise searches for the job search connectors you add here: Indeed, JobDataLake, ZipRecruiter, Dice, Aquent and Snagajob. It also builds searches on LinkedIn.com, HiringCafe.com, USAJOBS.gov and Naukri.com that you open and capture with the Develop21 Chrome extension, pulls openings from the careers pages of companies on your watchlist, and takes in forwarded job alerts.
+The Career Chat adds your stories. You take three short questionnaires on your Dashboard, on your interests, work styles and work values. Then you tell Claude about each role, and your stories are matched to standard occupations, skills, keywords and industries. Your Insights show the occupations matched to your work, your skill scores, your keywords and what your occupation pays.
 
-From the shortlist you pick the jobs worth a look and bring in the full description with one click, a link or a paste. Claude then reviews your fit honestly, in both directions: are you right for the job, and is the job right for you?
+Develop21 builds precise searches for the job search connectors you add, such as Indeed, ZipRecruiter and Dice. It also builds searches on LinkedIn, HiringCafe, USAJOBS and Naukri that you capture with the Develop21 Chrome extension, reads the careers pages of companies on your watchlist, and takes in forwarded job alerts.
 
-Every job you take forward stays in your tracker, from application to interviews and offers, or a decision to pass. Your Develop21 Dashboard shows it all in one place. See the demo at https://mcp.develop21.ai
+You pick the jobs worth a look, and Claude reviews your fit honestly, in both directions: are you right for the job, and is the job right for you? Every job you take forward stays in your tracker. See the Dashboard demo at https://mcp.develop21.ai
 
-Resumes and cover letters are tailored job by job, in the employer's language and built from your own words. Truthful reframing only, never invented experience. Before you send anything, a free AI-writing check with Pangram shows whether it reads as yours.
+Resumes and cover letters are tailored job by job, in the employer's language, from your own words. Truthful reframing only, never invented experience. A free Pangram AI-writing check shows whether a document reads as yours.
 
-Develop21 never applies for you or contacts employers. Your resume, documents and job descriptions are encrypted at rest (AES-256-GCM), and we don't sell your data or use it for ads. Your account is created when you first connect and is free within storage limits; Develop21 Storage at $4.95/month removes them.
+Develop21 never applies for you or contacts employers. Sensitive content is encrypted at rest (AES-256-GCM), and we don't sell your data or use it for ads. Your account is free within storage limits. Develop21 Storage at $4.95/month removes them and adds the Insights comparisons with the job market.
 
 This is the official Claude plugin for [Develop21](https://develop21.ai). It bundles:
 
@@ -21,14 +21,9 @@ This is the official Claude plugin for [Develop21](https://develop21.ai). It bun
 
 ## Install
 
-**claude.ai (all plans):** follow the guided steps at [develop21.ai/start](https://develop21.ai/start) — pick Claude, download the plugin zip, upload it under Settings → Plugins, and connect.
+**claude.ai and the Claude apps:** open Customize, search for "Job Search by Develop21" and add the plugin, then connect. The guided steps are at [develop21.ai/start](https://develop21.ai/start).
 
-**Claude Code** (once this plugin is listed in the community marketplace):
-
-```
-/plugin marketplace add anthropics/claude-plugins-community
-/plugin install develop21@claude-community
-```
+**Claude Code:** run `/plugin`, find Job Search by Develop21 in the directory and install it.
 
 To try it straight from source: `claude --plugin-dir ./claude-plugin` from a clone of this repository.
 
@@ -39,3 +34,7 @@ Your career record lives in your Develop21 account, not in this plugin. View, do
 ## Support
 
 [support@develop21.com](mailto:support@develop21.com) — this repository is the published mirror of the plugin source, so issues and questions by email, please.
+
+## O*NET
+
+This plugin's service includes information from the O*NET Career Exploration Tools by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA). Used under the CC BY-ND 4.0 license. O*NET® is a trademark of USDOL/ETA.
