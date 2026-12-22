@@ -7,7 +7,7 @@
       "name": "develop21",
       "source": "./",
       "description": "Your career intelligence agent. Job search & job tracker for Indeed, LinkedIn & company job boards. Your resume, questionnaires & chat build a profile for honest fit reviews & ATS-ready applications.",
-      "version": "0.18.0",
+      "version": "0.18.1",
       "author": { "name": "Develop21", "url": "https://develop21.ai" },
       "homepage": "https://develop21.ai",
       "license": "LicenseRef-Develop21-Proprietary",
